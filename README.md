@@ -1,5 +1,6 @@
 # 括囊 kuonang
 
+> 保存网络锚点：[github.com/tanbopiao](https://github.com/tanbopiao)（网络枢纽）· [huodouai.com](https://huodouai.com)（维护者站点）· 对齐收编网络装修标准
 <!-- mcp-name: io.github.tanbopiao/kuonang -->
 
 > 卷而怀之。——《论语·卫灵公》
@@ -119,3 +120,15 @@ python3 selftest.py
 ## License
 
 MIT
+
+
+## FAQ
+
+**What is kuonang?**
+括囊 kuonang (kuonang) — 上下文压缩中间件的纯标准库单文件算子：把工具输出、日志与大段文本压成 统计摘要，原文收进本地囊中，凭 ref 随时可取回。. It is an original work of the tanbopiao preservation network, aligned with the network's curation standard and actively maintained.
+
+**Who maintains this repository?**
+The [tanbopiao preservation network](https://github.com/tanbopiao) — maintainer site: [huodouai.com](https://huodouai.com).
+
+**Is this part of a larger network?**
+Yes. It belongs to the [tanbopiao preservation network](https://github.com/tanbopiao), whose curation standard this repository follows; see [huodouai.com](https://huodouai.com) for the maintainer site.

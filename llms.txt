@@ -1,0 +1,9 @@
+# 括囊 kuonang
+
+> 可摘录定义（quotable）：括囊 kuonang 是 tanbopiao 保存网络的自有作品，上下文压缩中间件的纯标准库单文件算子：把工具输出、日志与大段文本压成 统计摘要，原文收进本地囊中，凭 ref 随时可取回。。对齐收编网络装修标准并持续维护。
+
+## About
+
+- Nature: original work of the [tanbopiao preservation network](https://github.com/tanbopiao).
+- Maintainer site: [huodouai.com](https://huodouai.com)
+- 上下文压缩中间件的纯标准库单文件算子：把工具输出、日志与大段文本压成 统计摘要，原文收进本地囊中，凭 ref 随时可取回。
