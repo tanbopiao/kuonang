@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kuonang"
+version = "0.1.0"
+description = "括囊 kuonang — 上下文压缩中间件的纯标准库单文件算子：JSON 统计压缩＋可逆留存＋MCP stdio。Context compression middleware: compress by default, retrieve the original anytime."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "元极恒一 (tanbopiao)" }]
+keywords = ["context", "compression", "mcp", "json", "llm", "token", "yuanshu"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+    "Topic :: Text Processing :: General",
+]
+
+[project.urls]
+Homepage = "https://github.com/tanbopiao"
+GitCode = "https://gitcode.com/zongyuangen/kuonang"
+Repository = "https://github.com/tanbopiao/kuonang"
+
+[project.scripts]
+kuonang = "kuonang:main"
+
+[tool.setuptools]
+py-modules = ["kuonang"]

@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.tanbopiao/kuonang",
+  "title": "括囊 kuonang",
+  "description": "Context compression middleware: compress tool outputs and logs into statistical digests, retrieve the original anytime by ref. Zero-dependency single file, MCP stdio.",
+  "version": "0.1.0",
+  "websiteUrl": "https://gitcode.com/zongyuangen/kuonang",
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "kuonang",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/tanbopiao/kuonang",
+    "source": "github"
+  }
+}
